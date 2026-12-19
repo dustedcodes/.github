@@ -1,9 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg">
-    <img src="./banner-light.svg" alt="Dusted Codes: software engineering, cloud architecture and independent products" width="100%">
-  </picture>
+  <img src="./banner.jpg" alt="Dusted Codes: programming, coffee and indie hacking" width="100%">
 </p>
 
 # Dusted Codes Limited
